@@ -2,12 +2,12 @@
  "username": "Endikk",
  "stats": {
   "total": 740,
-  "days": 369,
+  "days": 370,
   "active_days": 76,
   "current_streak": {
-   "days": 2,
-   "start": "2026-12-15",
-   "end": "2026-12-16"
+   "days": 0,
+   "start": null,
+   "end": null
   },
   "longest_streak": {
    "days": 6,
@@ -1881,6 +1881,11 @@
   },
   {
    "date": "2026-12-17",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2026-12-18",
    "count": 0,
    "level": 0
   }
