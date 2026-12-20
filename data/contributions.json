@@ -2,12 +2,12 @@
  "username": "Endikk",
  "stats": {
   "total": 742,
-  "days": 371,
+  "days": 365,
   "active_days": 77,
   "current_streak": {
-   "days": 1,
-   "start": "2026-12-18",
-   "end": "2026-12-18"
+   "days": 0,
+   "start": null,
+   "end": null
   },
   "longest_streak": {
    "days": 6,
@@ -39,41 +39,6 @@
   }
  },
  "days": [
-  {
-   "date": "2025-12-14",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-15",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-16",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-17",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-18",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-19",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-20",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-12-21",
    "count": 0,
@@ -1891,6 +1856,11 @@
   },
   {
    "date": "2026-12-19",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2026-12-20",
    "count": 0,
    "level": 0
   }
